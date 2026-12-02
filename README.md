@@ -1,34 +1,35 @@
-# explorer
+# Liquid Explorer
 
-An Electron application with React and TypeScript
+Упрощённый проводник для рабочего стола на Electron + React с интерфейсом в стиле жидкого стекла.
 
-## Recommended IDE Setup
+## Возможности
 
-- [VSCode](https://code.visualstudio.com/) + [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) + [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+- Навигация по папкам с историей переходов и хлебными крошками
+- Быстрый доступ к системным папкам и дискам
+- Два режима отображения: сетка и список
+- Поиск по текущей папке и сортировка по имени, дате и размеру
+- Светлая и тёмная темы с анимацией перехода
+- Контекстное меню: открыть, показать в проводнике, копировать путь
+- Управление окном из собственной панели заголовка
 
-## Project Setup
+## Стек
 
-### Install
+- Electron + electron-vite
+- React + TypeScript
+- FSD-архитектура
+- Motion для анимаций
+- Lucide для иконок
+
+## Разработка
 
 ```bash
-$ npm install
+npm install
+npm run dev
 ```
 
-### Development
+## Сборка
 
 ```bash
-$ npm run dev
-```
-
-### Build
-
-```bash
-# For windows
-$ npm run build:win
-
-# For macOS
-$ npm run build:mac
-
-# For Linux
-$ npm run build:linux
+npm run build
+npm run build:win
 ```
